@@ -1,7 +1,7 @@
 {
-  "name": "sample-node-github-actions",
+  "name": "node-project-sample-github-action",
   "version": "1.0.0",
-  "description": "A simple Node.js app with build and test using GitHub Actions",
+  "description": "Sample Node.js application with GitHub Actions CI",
   "main": "src/app.js",
   "scripts": {
     "build": "node --check src/app.js",
