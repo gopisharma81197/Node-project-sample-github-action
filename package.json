@@ -1,0 +1,13 @@
+{
+  "name": "sample-node-github-actions",
+  "version": "1.0.0",
+  "description": "A simple Node.js app with build and test using GitHub Actions",
+  "main": "src/app.js",
+  "scripts": {
+    "build": "node --check src/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
